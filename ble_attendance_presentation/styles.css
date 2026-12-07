@@ -46,13 +46,16 @@
    RESET & BASE
    ============================================================ */
 
-*, *::before, *::after {
+*,
+*::before,
+*::after {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
 
-html, body {
+html,
+body {
   width: 100%;
   height: 100%;
   overflow: hidden;
@@ -188,13 +191,27 @@ body::before {
 }
 
 @keyframes slideEnter {
-  from { opacity: 0; transform: translateX(40px); }
-  to   { opacity: 1; transform: translateX(0); }
+  from {
+    opacity: 0;
+    transform: translateX(40px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
 }
 
 @keyframes slideExit {
-  from { opacity: 1; transform: translateX(0); }
-  to   { opacity: 0; transform: translateX(-40px); }
+  from {
+    opacity: 1;
+    transform: translateX(0);
+  }
+
+  to {
+    opacity: 0;
+    transform: translateX(-40px);
+  }
 }
 
 .slide.entering-reverse {
@@ -207,13 +224,27 @@ body::before {
 }
 
 @keyframes slideEnterReverse {
-  from { opacity: 0; transform: translateX(-40px); }
-  to   { opacity: 1; transform: translateX(0); }
+  from {
+    opacity: 0;
+    transform: translateX(-40px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
 }
 
 @keyframes slideExitReverse {
-  from { opacity: 1; transform: translateX(0); }
-  to   { opacity: 0; transform: translateX(40px); }
+  from {
+    opacity: 1;
+    transform: translateX(0);
+  }
+
+  to {
+    opacity: 0;
+    transform: translateX(40px);
+  }
 }
 
 .slide-content {
@@ -241,62 +272,189 @@ body::before {
   animation: itemReveal 0.5s cubic-bezier(0.22, 1, 0.36, 1) forwards;
 }
 
-.slide.active .anim-item:nth-child(1) { animation-delay: 0.08s; }
-.slide.active .anim-item:nth-child(2) { animation-delay: 0.16s; }
-.slide.active .anim-item:nth-child(3) { animation-delay: 0.24s; }
-.slide.active .anim-item:nth-child(4) { animation-delay: 0.32s; }
-.slide.active .anim-item:nth-child(5) { animation-delay: 0.40s; }
-.slide.active .anim-item:nth-child(6) { animation-delay: 0.48s; }
-.slide.active .anim-item:nth-child(7) { animation-delay: 0.56s; }
+.slide.active .anim-item:nth-child(1) {
+  animation-delay: 0.08s;
+}
+
+.slide.active .anim-item:nth-child(2) {
+  animation-delay: 0.16s;
+}
+
+.slide.active .anim-item:nth-child(3) {
+  animation-delay: 0.24s;
+}
+
+.slide.active .anim-item:nth-child(4) {
+  animation-delay: 0.32s;
+}
+
+.slide.active .anim-item:nth-child(5) {
+  animation-delay: 0.40s;
+}
+
+.slide.active .anim-item:nth-child(6) {
+  animation-delay: 0.48s;
+}
+
+.slide.active .anim-item:nth-child(7) {
+  animation-delay: 0.56s;
+}
 
 /* Deep nested anim-items */
-.slide.active .col-left .anim-item:nth-child(1) { animation-delay: 0.12s; }
-.slide.active .col-left .anim-item:nth-child(2) { animation-delay: 0.22s; }
-.slide.active .col-left .anim-item:nth-child(3) { animation-delay: 0.32s; }
-.slide.active .col-left .anim-item:nth-child(4) { animation-delay: 0.42s; }
-.slide.active .col-right .anim-item:nth-child(1) { animation-delay: 0.18s; }
-.slide.active .col-right .anim-item:nth-child(2) { animation-delay: 0.30s; }
-.slide.active .col-right .anim-item:nth-child(3) { animation-delay: 0.42s; }
+.slide.active .col-left .anim-item:nth-child(1) {
+  animation-delay: 0.12s;
+}
 
-.slide.active .three-cards .anim-item:nth-child(1) { animation-delay: 0.15s; }
-.slide.active .three-cards .anim-item:nth-child(2) { animation-delay: 0.28s; }
-.slide.active .three-cards .anim-item:nth-child(3) { animation-delay: 0.41s; }
+.slide.active .col-left .anim-item:nth-child(2) {
+  animation-delay: 0.22s;
+}
 
-.slide.active .four-cards .anim-item:nth-child(1) { animation-delay: 0.10s; }
-.slide.active .four-cards .anim-item:nth-child(2) { animation-delay: 0.20s; }
-.slide.active .four-cards .anim-item:nth-child(3) { animation-delay: 0.30s; }
-.slide.active .four-cards .anim-item:nth-child(4) { animation-delay: 0.40s; }
+.slide.active .col-left .anim-item:nth-child(3) {
+  animation-delay: 0.32s;
+}
 
-.slide.active .metric-grid .anim-item:nth-child(1) { animation-delay: 0.1s; }
-.slide.active .metric-grid .anim-item:nth-child(2) { animation-delay: 0.2s; }
-.slide.active .metric-grid .anim-item:nth-child(3) { animation-delay: 0.3s; }
-.slide.active .metric-grid .anim-item:nth-child(4) { animation-delay: 0.4s; }
+.slide.active .col-left .anim-item:nth-child(4) {
+  animation-delay: 0.42s;
+}
 
-.slide.active .step-flow .anim-item:nth-child(1) { animation-delay: 0.1s; }
-.slide.active .step-flow .anim-item:nth-child(2) { animation-delay: 0.2s; }
-.slide.active .step-flow .anim-item:nth-child(3) { animation-delay: 0.3s; }
-.slide.active .step-flow .anim-item:nth-child(4) { animation-delay: 0.4s; }
-.slide.active .step-flow .anim-item:nth-child(5) { animation-delay: 0.5s; }
-.slide.active .step-flow .anim-item:nth-child(6) { animation-delay: 0.6s; }
+.slide.active .col-right .anim-item:nth-child(1) {
+  animation-delay: 0.18s;
+}
 
-.slide.active .takeaway-list .anim-item:nth-child(1) { animation-delay: 0.08s; }
-.slide.active .takeaway-list .anim-item:nth-child(2) { animation-delay: 0.16s; }
-.slide.active .takeaway-list .anim-item:nth-child(3) { animation-delay: 0.24s; }
-.slide.active .takeaway-list .anim-item:nth-child(4) { animation-delay: 0.32s; }
-.slide.active .takeaway-list .anim-item:nth-child(5) { animation-delay: 0.40s; }
+.slide.active .col-right .anim-item:nth-child(2) {
+  animation-delay: 0.30s;
+}
 
-.slide.active .challenge-list .anim-item:nth-child(1) { animation-delay: 0.12s; }
-.slide.active .challenge-list .anim-item:nth-child(2) { animation-delay: 0.24s; }
-.slide.active .challenge-list .anim-item:nth-child(3) { animation-delay: 0.36s; }
+.slide.active .col-right .anim-item:nth-child(3) {
+  animation-delay: 0.42s;
+}
 
-.slide.active .team-grid .anim-item:nth-child(1) { animation-delay: 0.12s; }
-.slide.active .team-grid .anim-item:nth-child(2) { animation-delay: 0.22s; }
-.slide.active .team-grid .anim-item:nth-child(3) { animation-delay: 0.32s; }
-.slide.active .team-grid .anim-item:nth-child(4) { animation-delay: 0.42s; }
+.slide.active .three-cards .anim-item:nth-child(1) {
+  animation-delay: 0.15s;
+}
+
+.slide.active .three-cards .anim-item:nth-child(2) {
+  animation-delay: 0.28s;
+}
+
+.slide.active .three-cards .anim-item:nth-child(3) {
+  animation-delay: 0.41s;
+}
+
+.slide.active .four-cards .anim-item:nth-child(1) {
+  animation-delay: 0.10s;
+}
+
+.slide.active .four-cards .anim-item:nth-child(2) {
+  animation-delay: 0.20s;
+}
+
+.slide.active .four-cards .anim-item:nth-child(3) {
+  animation-delay: 0.30s;
+}
+
+.slide.active .four-cards .anim-item:nth-child(4) {
+  animation-delay: 0.40s;
+}
+
+.slide.active .metric-grid .anim-item:nth-child(1) {
+  animation-delay: 0.1s;
+}
+
+.slide.active .metric-grid .anim-item:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.slide.active .metric-grid .anim-item:nth-child(3) {
+  animation-delay: 0.3s;
+}
+
+.slide.active .metric-grid .anim-item:nth-child(4) {
+  animation-delay: 0.4s;
+}
+
+.slide.active .step-flow .anim-item:nth-child(1) {
+  animation-delay: 0.1s;
+}
+
+.slide.active .step-flow .anim-item:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.slide.active .step-flow .anim-item:nth-child(3) {
+  animation-delay: 0.3s;
+}
+
+.slide.active .step-flow .anim-item:nth-child(4) {
+  animation-delay: 0.4s;
+}
+
+.slide.active .step-flow .anim-item:nth-child(5) {
+  animation-delay: 0.5s;
+}
+
+.slide.active .step-flow .anim-item:nth-child(6) {
+  animation-delay: 0.6s;
+}
+
+.slide.active .takeaway-list .anim-item:nth-child(1) {
+  animation-delay: 0.08s;
+}
+
+.slide.active .takeaway-list .anim-item:nth-child(2) {
+  animation-delay: 0.16s;
+}
+
+.slide.active .takeaway-list .anim-item:nth-child(3) {
+  animation-delay: 0.24s;
+}
+
+.slide.active .takeaway-list .anim-item:nth-child(4) {
+  animation-delay: 0.32s;
+}
+
+.slide.active .takeaway-list .anim-item:nth-child(5) {
+  animation-delay: 0.40s;
+}
+
+.slide.active .challenge-list .anim-item:nth-child(1) {
+  animation-delay: 0.12s;
+}
+
+.slide.active .challenge-list .anim-item:nth-child(2) {
+  animation-delay: 0.24s;
+}
+
+.slide.active .challenge-list .anim-item:nth-child(3) {
+  animation-delay: 0.36s;
+}
+
+.slide.active .team-grid .anim-item:nth-child(1) {
+  animation-delay: 0.12s;
+}
+
+.slide.active .team-grid .anim-item:nth-child(2) {
+  animation-delay: 0.22s;
+}
+
+.slide.active .team-grid .anim-item:nth-child(3) {
+  animation-delay: 0.32s;
+}
+
+.slide.active .team-grid .anim-item:nth-child(4) {
+  animation-delay: 0.42s;
+}
 
 @keyframes itemReveal {
-  from { opacity: 0; transform: translateY(20px); }
-  to   { opacity: 1; transform: translateY(0); }
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 /* ============================================================
@@ -323,9 +481,20 @@ body::before {
   background: var(--cyan);
 }
 
-.deco-line-1 { height: 40px; opacity: 0.3; }
-.deco-line-2 { height: 28px; opacity: 0.5; }
-.deco-line-3 { height: 16px; opacity: 0.7; }
+.deco-line-1 {
+  height: 40px;
+  opacity: 0.3;
+}
+
+.deco-line-2 {
+  height: 28px;
+  opacity: 0.5;
+}
+
+.deco-line-3 {
+  height: 16px;
+  opacity: 0.7;
+}
 
 /* BLE signal rings on title */
 .title-ble-rings {
@@ -348,14 +517,40 @@ body::before {
   animation: ringPulse 3s ease-out infinite;
 }
 
-.ble-ring:nth-child(1) { width: 60px; height: 60px; animation-delay: 0s; }
-.ble-ring:nth-child(2) { width: 120px; height: 120px; animation-delay: 0.6s; }
-.ble-ring:nth-child(3) { width: 180px; height: 180px; animation-delay: 1.2s; }
-.ble-ring:nth-child(4) { width: 240px; height: 240px; animation-delay: 1.8s; }
+.ble-ring:nth-child(1) {
+  width: 60px;
+  height: 60px;
+  animation-delay: 0s;
+}
+
+.ble-ring:nth-child(2) {
+  width: 120px;
+  height: 120px;
+  animation-delay: 0.6s;
+}
+
+.ble-ring:nth-child(3) {
+  width: 180px;
+  height: 180px;
+  animation-delay: 1.2s;
+}
+
+.ble-ring:nth-child(4) {
+  width: 240px;
+  height: 240px;
+  animation-delay: 1.8s;
+}
 
 @keyframes ringPulse {
-  0%   { opacity: 0.6; transform: translate(-50%, -50%) scale(0.8); }
-  100% { opacity: 0; transform: translate(-50%, -50%) scale(1.2); }
+  0% {
+    opacity: 0.6;
+    transform: translate(-50%, -50%) scale(0.8);
+  }
+
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(1.2);
+  }
 }
 
 .ble-ring-center {
@@ -507,7 +702,8 @@ body::before {
   align-items: start;
 }
 
-.col-left, .col-right {
+.col-left,
+.col-right {
   display: flex;
   flex-direction: column;
   gap: 16px;
@@ -538,7 +734,7 @@ body::before {
   line-height: 1.65;
 }
 
-.card p + p {
+.card p+p {
   margin-top: 8px;
 }
 
@@ -547,11 +743,25 @@ body::before {
   font-weight: 600;
 }
 
-.card-warn h3 { color: var(--rose); }
-.card-blue h3 { color: var(--blue); }
-.card-teal h3 { color: var(--teal); }
-.card-emerald h3 { color: var(--emerald); }
-.card-violet h3 { color: var(--violet); }
+.card-warn h3 {
+  color: var(--rose);
+}
+
+.card-blue h3 {
+  color: var(--blue);
+}
+
+.card-teal h3 {
+  color: var(--teal);
+}
+
+.card-emerald h3 {
+  color: var(--emerald);
+}
+
+.card-violet h3 {
+  color: var(--violet);
+}
 
 /* ============================================================
    HIGHLIGHT BOX
@@ -934,8 +1144,17 @@ body::before {
 }
 
 @keyframes demoPulse {
-  0%, 100% { transform: scale(1); opacity: 0.5; }
-  50%      { transform: scale(1.05); opacity: 1; }
+
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 0.5;
+  }
+
+  50% {
+    transform: scale(1.05);
+    opacity: 1;
+  }
 }
 
 .demo-icon-wrap svg {
@@ -1192,12 +1411,27 @@ body::before {
   border-radius: 50%;
 }
 
-.dot-done { background: var(--emerald); box-shadow: 0 0 8px rgba(52, 211, 153, 0.4); }
-.dot-progress { background: var(--amber); box-shadow: 0 0 8px rgba(245, 158, 11, 0.4); animation: dotBlink 1.5s ease-in-out infinite; }
+.dot-done {
+  background: var(--emerald);
+  box-shadow: 0 0 8px rgba(52, 211, 153, 0.4);
+}
+
+.dot-progress {
+  background: var(--amber);
+  box-shadow: 0 0 8px rgba(245, 158, 11, 0.4);
+  animation: dotBlink 1.5s ease-in-out infinite;
+}
 
 @keyframes dotBlink {
-  0%, 100% { opacity: 1; }
-  50% { opacity: 0.4; }
+
+  0%,
+  100% {
+    opacity: 1;
+  }
+
+  50% {
+    opacity: 0.4;
+  }
 }
 
 .status-list {
@@ -1256,8 +1490,13 @@ body::before {
   background: var(--bg-card);
 }
 
-.milestone-table thead th:first-child { border-radius: 8px 0 0 0; }
-.milestone-table thead th:last-child  { border-radius: 0 8px 0 0; }
+.milestone-table thead th:first-child {
+  border-radius: 8px 0 0 0;
+}
+
+.milestone-table thead th:last-child {
+  border-radius: 0 8px 0 0;
+}
 
 .milestone-table tbody td {
   padding: 10px 14px;
@@ -1578,10 +1817,23 @@ body::before {
 }
 
 @keyframes floatParticle {
-  0%   { transform: translateY(100vh) translateX(0); opacity: 0; }
-  10%  { opacity: 0.1; }
-  90%  { opacity: 0.1; }
-  100% { transform: translateY(-10vh) translateX(40px); opacity: 0; }
+  0% {
+    transform: translateY(100vh) translateX(0);
+    opacity: 0;
+  }
+
+  10% {
+    opacity: 0.1;
+  }
+
+  90% {
+    opacity: 0.1;
+  }
+
+  100% {
+    transform: translateY(-10vh) translateX(40px);
+    opacity: 0;
+  }
 }
 
 /* ============================================================
@@ -1670,4 +1922,61 @@ body::before {
   background: rgba(34, 211, 238, 0.12);
   padding: 3px 8px;
   border-radius: 3px;
+}
+
+
+
+/* ── Fixed Institutional Brand Bar (Present on every slide) ─ */
+.inst-brand-bar {
+  position: fixed;
+  top: 10px;
+  left: 20px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  padding: 5px 16px;
+  border-radius: 28px;
+  border: 1px solid var(--border);
+  box-shadow: 0 4px 16px rgba(20, 34, 32, 0.06);
+  z-index: 900;
+  transition: all 0.25s ease;
+}
+
+.inst-brand-bar:hover {
+  background: #ffffff;
+  border-color: rgba(34, 107, 107, 0.35);
+  box-shadow: 0 6px 22px rgba(34, 107, 107, 0.12);
+}
+
+.brand-logo {
+  display: block;
+  object-fit: contain;
+}
+
+.logo-charusat {
+  height: 29px;
+  width: auto;
+  max-width: 160px;
+}
+
+.logo-cspit {
+  height: 33px;
+  width: auto;
+}
+
+.logo-ce {
+  height: 33px;
+  width: 33px;
+  border-radius: 50%;
+  background: #ffffff;
+  border: 1px solid rgba(34, 107, 107, 0.18);
+}
+
+.brand-divider {
+  width: 1px;
+  height: 20px;
+  background: rgba(34, 107, 107, 0.22);
 }
